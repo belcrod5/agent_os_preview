@@ -2,8 +2,17 @@
 音声とハンドジェスチャーでコンピューターを操作する、リビング向けの次世代OSコンセプトです。  
 Apple Vision Proに近い空間コンピューティングの体験を目指しつつ、頭部装着デバイスではなく「テレビの前に座って使う」ことを前提に設計しています。
 
-[![Demo Video](https://img.youtube.com/vi/wpcc_yXNUjM/hqdefault.jpg)](https://www.youtube.com/watch?v=wpcc_yXNUjM)
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=wpcc_yXNUjM">
+    <img src="./video_thumb.jpg" width="720" alt="Agent OS demo video thumbnail" />
+  </a>
+  <p><strong>Demo Video</strong> · YouTubeでデモ動画を確認できます</p>
+</div>
 
+<div align="center">
+  <img src="./image.jpg" width="900" alt="Agent OS concept UI screenshot" />
+  <p><strong>Screenshot</strong> · UIの雰囲気</p>
+</div>
 
 ## 概要
 - 直感的な操作（音声＋ジェスチャー）で、日常の情報操作を手放しで行う
